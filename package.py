@@ -6,9 +6,14 @@ authors = ["OpenImageIO Developers"]
 description = "OpenImageIO is a library for reading and writing images in many popular formats."
 
 variants = [
-    ["python-3.11"],
-    ["python-3.12"],
-    ["python-3.13"],
+    ["python-3.9",  "imath-3.1.9", "openvdb-11.0.0"],
+    ["python-3.10", "imath-3.1.9", "openvdb-11.0.0"],
+    ["python-3.10", "imath-3.2.0", "openvdb-11.0.0"],
+    ["python-3.11", "imath-3.1.9", "openvdb-13.0.0"],
+    ["python-3.11", "imath-3.2.0", "openvdb-13.0.0"],
+    ["python-3.12", "imath-3.1.9", "openvdb-13.0.0"],
+    ["python-3.12", "imath-3.2.0", "openvdb-13.0.0"],
+    ["python-3.13", "imath-3.2.0", "openvdb-13.0.0"],
 ]
 
 tools = [
@@ -26,7 +31,6 @@ requires = [
     "libpng-1.6.43",
     "libtiff-4.6.0",
     "openexr-3.3.3",
-    "imath-3.2.0",
     "ocio-2.5.0",
     "boost-1.85.0",
     "freetype-2.13.2",
@@ -35,7 +39,6 @@ requires = [
     "openjpeg2-2.5.0",
     "ptex-2.4.2",
     "qt-6.9.1",
-    "openvdb-13.0.0",
     "blosc-1.21.5",
 ]
 
